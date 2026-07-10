@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Page not found - Guide4trips</title>
+<script>
+(function(){
+  var path = window.location.pathname.replace(/\/+$/, '');
+  var guideMatch = path.match(/^\/guides\/([A-Za-z0-9-]+)$/);
+  if (guideMatch) {
+    window.location.replace('/guides/' + guideMatch[1] + '.html' + window.location.search + window.location.hash);
+  }
+})();
+</script>
+<style>
+body{font-family:Inter,system-ui,sans-serif;background:#f8fafc;color:#0f172a;margin:0;min-height:100vh;display:grid;place-items:center;padding:24px}
+.card{max-width:560px;background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:30px;box-shadow:0 12px 30px rgba(15,23,42,.08)}
+h1{margin:0 0 10px;font-size:28px;color:#0B2545}
+p{font-size:16px;line-height:1.7;color:#475569}
+a{color:#2563eb;font-weight:700}
+</style>
+<script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1">
+  (function () {
+      var script = document.createElement("script");
+      script.async = 1;
+      script.src = 'https://tpembars.com/NTMwMDI1.js?t=530025';
+      document.head.appendChild(script);
+  })();
+</script>
+</head>
+<body>
+<main class="card">
+  <h1>Page not found</h1>
+  <p>The guide link may have moved. Please return to the <a href="/">Guide4trips homepage</a> and choose the guide again.</p>
+</main>
+</body>
+</html>

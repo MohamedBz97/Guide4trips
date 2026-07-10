@@ -1,0 +1,148 @@
+/* Guide4trips — Shared article stylesheet (KAYAK Inspired) */
+
+/* ── Utility ──────────────────────────────────────────────── */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+:focus-visible{outline:2px solid #192024;outline-offset:3px;border-radius:3px}
+
+/* ── Reset ────────────────────────────────────────────────── */
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'TT Hoves Variable', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;background:#FFFFFF;color:#192024;-webkit-font-smoothing:antialiased;font-size:14px;line-height:20px}
+a{color:#004E8E;text-decoration:none}
+a:hover{text-decoration:underline;opacity:0.8}
+img{max-width:100%;display:block}
+
+/* ── Nav ──────────────────────────────────────────────────── */
+.site-nav{background:#FFFFFF;padding:0 24px;display:flex;align-items:center;height:64px;gap:12px;position:sticky;top:0;z-index:100;border-bottom:1px solid #D9E2E8}
+.site-nav .logo{display:flex;align-items:center;gap:9px;text-decoration:none;flex:1}
+.site-nav .logo-icon{width:32px;height:32px;background:#192024;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:14px;flex-shrink:0;aria-hidden:true}
+.site-nav .logo-name{color:#192024;font-weight:600;font-size:16px;letter-spacing:-.02em;line-height:1.1}
+.site-nav .logo-sub{color:#8796A1;font-size:11px;letter-spacing:.05em;text-transform:uppercase}
+/* Nav CTA — min 44px touch target */
+.site-nav .cta{background:#192024;border:none;border-radius:8px;padding:12px 24px;font-size:14px;font-weight:600;color:#FFFFFF;cursor:pointer;text-decoration:none;white-space:nowrap;font-family:inherit;transition:all .15s;min-height:44px;display:inline-flex;align-items:center}
+.site-nav .cta:hover{background:#1F282D;text-decoration:none}
+
+/* ── Breadcrumb ───────────────────────────────────────────── */
+.breadcrumb{background:#FFFFFF;border-bottom:1px solid #D9E2E8;padding:12px 0}
+.breadcrumb .inner{max-width:760px;margin:0 auto;padding:0 20px;display:flex;gap:6px;align-items:center;font-size:12px;color:#8796A1;flex-wrap:wrap}
+.breadcrumb a{color:#004E8E;text-decoration:none}
+.breadcrumb a:hover{text-decoration:underline}
+.breadcrumb .sep{color:#D2DAE0}
+
+/* ── Hero ─────────────────────────────────────────────────── */
+.article-hero{position:relative;height:380px;overflow:hidden}
+.article-hero img{width:100%;height:100%;object-fit:cover}
+.article-hero .overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(25,32,36,.85) 0%,rgba(25,32,36,.3) 60%,transparent 100%)}
+.article-hero .hero-content{position:absolute;bottom:0;left:0;right:0;padding:28px 24px;max-width:800px;margin:0 auto}
+.article-hero .tag{display:inline-flex;align-items:center;gap:6px;background:#F0F3F5;border:1px solid #D9E2E8;border-radius:4px;padding:5px 13px;font-size:11px;font-weight:600;color:#192024;letter-spacing:.06em;text-transform:uppercase;margin-bottom:12px}
+.article-hero h1{font-size:32px;font-weight:700;color:#FFFFFF;line-height:40px;letter-spacing:-.02em;text-wrap:pretty;margin-bottom:14px}
+.article-hero .meta{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.article-hero .meta span{font-size:12px;color:rgba(255,255,255,.8);display:flex;align-items:center;gap:5px}
+
+/* ── Article layout ───────────────────────────────────────── */
+.article-wrap{max-width:760px;margin:0 auto;padding:40px 20px 88px;background:#FFFFFF}
+
+/* ── Intro ────────────────────────────────────────────────── */
+.article-intro{font-size:16px;color:#192024;line-height:24px;margin-bottom:32px;padding-bottom:32px;border-bottom:1px solid #D9E2E8}
+
+/* ── Body ─────────────────────────────────────────────────── */
+.article-body h2{font-size:24px;font-weight:600;color:#192024;margin:36px 0 14px;letter-spacing:-.01em;line-height:32px}
+.article-body h3{font-size:18px;font-weight:600;color:#192024;margin:24px 0 10px;line-height:24px}
+.article-body p{font-size:14px;color:#192024;line-height:20px;margin-bottom:16px}
+.article-body ul,.article-body ol{margin:0 0 18px 22px}
+.article-body li{font-size:14px;color:#192024;line-height:20px;margin-bottom:6px}
+.article-body strong{color:#192024;font-weight:600}
+
+/* ── CTA box ──────────────────────────────────────────────── */
+.cta-box{background:#1F282D;border-radius:12px;padding:24px 24px 22px;margin:32px 0;color:#FFFFFF}
+.cta-box .cta-label{font-size:11px;font-weight:600;color:#8796A1;letter-spacing:.07em;text-transform:uppercase;margin-bottom:8px}
+.cta-box h3{font-size:18px;font-weight:700;color:#FFFFFF;margin-bottom:8px;letter-spacing:-.01em}
+.cta-box p{font-size:13px;color:rgba(255,255,255,.8);margin-bottom:18px;line-height:1.7}
+.cta-box .trust{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.cta-box .trust span{font-size:12px;color:rgba(255,255,255,.8);display:flex;align-items:center;gap:5px}
+/* CTA button — Secondary button on dark surface */
+.cta-box .btn{display:inline-flex;align-items:center;background:#FFFFFF;border-radius:8px;padding:12px 24px;font-size:14px;font-weight:600;color:#192024;text-decoration:none;cursor:pointer;transition:all .15s;min-height:44px;border:none}
+.cta-box .btn:hover{background:#F9FAFB;text-decoration:none;transform:translateY(-1px);box-shadow:0px 3px 6px rgba(25, 32, 36, 0.16)}
+.cta-box .disclaimer{font-size:11px;color:rgba(255,255,255,.5);margin-top:12px}
+
+/* Traveller review quote */
+.cta-quote{background:rgba(255,255,255,.05);border-left:3px solid #8796A1;border-radius:0 8px 8px 0;padding:11px 14px;margin:0 0 18px;font-size:13px;color:rgba(255,255,255,.9);font-style:italic;line-height:1.6}
+.cta-quote cite{display:block;font-size:11px;color:rgba(255,255,255,.5);font-style:normal;margin-top:5px}
+
+/* Urgency line */
+.cta-urgency{font-size:12px;color:#8796A1;display:flex;align-items:center;gap:5px;margin-top:10px;font-weight:600}
+
+/* ── Early CTA (after quick-facts) ───────────────────────── */
+.early-cta{display:flex;align-items:center;justify-content:space-between;background:#F0F3F5;border:1px solid #D9E2E8;border-left:3px solid #192024;border-radius:12px;padding:13px 16px;margin:24px 0;gap:12px;flex-wrap:wrap}
+.early-cta-text{font-size:13px;color:#8796A1;line-height:1.4}
+.early-cta-text strong{display:block;font-size:14px;color:#192024;margin-bottom:2px}
+.early-cta-link{display:inline-flex;align-items:center;background:#192024;border-radius:8px;padding:12px 24px;font-size:14px;font-weight:600;color:#FFFFFF;text-decoration:none;white-space:nowrap;flex-shrink:0;transition:all .15s;min-height:44px}
+.early-cta-link:hover{background:#1F282D;text-decoration:none;transform:translateY(-1px)}
+
+/* ── Info box ─────────────────────────────────────────────── */
+.info-box{background:#F0F3F5;border:1px solid #D9E2E8;border-radius:12px;padding:18px 20px;margin:24px 0}
+.info-box .info-title{font-size:13px;font-weight:700;color:#192024;margin-bottom:8px;display:flex;align-items:center;gap:6px}
+.info-box p,.info-box li{font-size:13px;color:#192024;line-height:1.7}
+.info-box ul{margin-left:18px}
+
+/* ── Quick facts ──────────────────────────────────────────── */
+.quick-facts{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:24px 0}
+@media(min-width:480px){.quick-facts{grid-template-columns:repeat(4,1fr)}}
+.fact{background:#FFFFFF;border:1px solid #D9E2E8;border-radius:12px;padding:14px;text-align:center}
+.fact .fact-val{font-size:20px;font-weight:700;color:#192024;letter-spacing:-.02em}
+.fact .fact-label{font-size:11px;color:#8796A1;margin-top:3px}
+
+/* ── Sticky bottom bar (all screen sizes) ─────────────────── */
+.sticky-bar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:300;background:#192024;border-top:1px solid #2C3439;padding:12px 20px;align-items:center;justify-content:space-between;gap:12px;box-shadow:0 -4px 20px rgba(0,0,0,.25)}
+.sticky-bar-inner{max-width:760px;margin:0 auto;width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.sticky-bar-text{color:#FFFFFF;font-size:13px;font-weight:600;line-height:1.3;flex:1;min-width:0}
+.sticky-bar-sub{font-size:11px;color:rgba(255,255,255,.7);font-weight:400;margin-top:2px}
+/* Sticky CTA — min 44px touch target */
+.sticky-bar-btn{background:#FFFFFF;border:none;border-radius:8px;padding:12px 24px;font-size:14px;font-weight:600;color:#192024;text-decoration:none;white-space:nowrap;flex-shrink:0;transition:all .15s;min-height:44px;display:inline-flex;align-items:center;cursor:pointer}
+.sticky-bar-btn:hover{background:#F9FAFB;text-decoration:none;transform:translateY(-1px)}
+
+/* ── Footer ───────────────────────────────────────────────── */
+.site-footer{background:#192024;padding:28px 24px 32px;margin-top:0;border-top:1px solid #2C3439}
+.site-footer .inner{max-width:1100px;margin:0 auto}
+.site-footer .logo-row{display:flex;align-items:center;gap:9px;margin-bottom:12px}
+.site-footer .f-name{color:#FFFFFF;font-size:14px;font-weight:600}
+.site-footer .f-sub{color:#8796A1;font-size:12px;margin-left:4px}
+.site-footer p{font-size:12px;color:rgba(255,255,255,.6);line-height:1.7;max-width:500px;margin-bottom:14px}
+.site-footer .links{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:14px}
+.site-footer .links a{font-size:12px;color:rgba(255,255,255,.6);text-decoration:none;transition:color .15s}
+.site-footer .links a:hover{color:#FFFFFF}
+.site-footer .copy{font-size:11px;color:rgba(255,255,255,.4);border-top:1px solid #2C3439;padding-top:14px}
+
+/* ── Responsive ───────────────────────────────────────────── */
+@media(max-width:600px){
+  .article-hero{height:280px}
+  .article-wrap{padding:32px 16px 88px}
+  .cta-box{padding:20px 18px 18px}
+}
+@media(max-width:480px){
+  .sticky-bar{padding:10px 16px}
+  .sticky-bar-btn{padding:10px 14px;font-size:12px}
+}
+
+/* Experience polish and conversion motion */
+.article-progress{position:fixed;top:0;left:0;height:3px;width:0;background:#004E8E;z-index:500;box-shadow:0 0 18px rgba(0,78,142,.45);transition:width .08s linear}
+.article-hero img{transform:scale(1.03);transition:transform 5s ease}
+body.loaded .article-hero img{transform:scale(1)}
+.site-nav .cta,.early-cta-link,.cta-box .btn,.sticky-bar-btn{position:relative;overflow:hidden}
+.site-nav .cta::after,.early-cta-link::after,.cta-box .btn::after,.sticky-bar-btn::after{content:"";position:absolute;top:-70%;bottom:-70%;width:34px;background:rgba(255,255,255,.2);transform:rotate(25deg) translateX(-90px);animation:guideCtaSweep 5.6s ease-in-out infinite;pointer-events:none}
+@keyframes guideCtaSweep{0%,70%{transform:rotate(25deg) translateX(-90px)}88%,100%{transform:rotate(25deg) translateX(230px)}}
+.early-cta,.cta-box,.info-box,.quick-facts,.article-body h2,.article-body p,.article-body ul{transition:opacity .55s ease,transform .55s ease}
+.guide-soft-reveal{opacity:0;transform:translateY(20px)}
+.guide-soft-reveal.revealed{opacity:1;transform:none}
+.cta-box{box-shadow:none}
+.cta-box:hover{transform:translateY(-1px);box-shadow:0px 3px 6px rgba(25, 32, 36, 0.16)}
+.sticky-bar{transform:translateY(100%);transition:transform .3s ease,box-shadow .3s ease}
+.sticky-bar.show{transform:translateY(0)}
+.booking-toast{position:fixed;left:50%;bottom:86px;z-index:420;transform:translate(-50%,18px);opacity:0;pointer-events:none;background:#FFFFFF;color:#192024;border:1px solid #D9E2E8;border-radius:12px;padding:11px 16px;font-size:13px;font-weight:700;box-shadow:0px 6px 12px rgba(25, 32, 36, 0.12);transition:opacity .25s ease,transform .25s ease;white-space:nowrap}
+.booking-toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:600px){.booking-toast{bottom:96px;max-width:calc(100vw - 32px);white-space:normal;text-align:center}}
+@media(prefers-reduced-motion:reduce){
+  *{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}
+  .guide-soft-reveal{opacity:1;transform:none}
+  .sticky-bar{transform:none}
+}

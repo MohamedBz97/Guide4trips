@@ -1,0 +1,100 @@
+[build]
+  publish = "."
+
+# ── Page rewrites (200 = silent rewrite, prevents redirect loops with Pretty URLs) ──
+[[redirects]]
+  from = "/blog"
+  to   = "/blog.html"
+  status = 200
+
+[[redirects]]
+  from = "/blog/"
+  to   = "/blog.html"
+  status = 200
+
+[[redirects]]
+  from = "/tours"
+  to   = "/tours.html"
+  status = 200
+
+[[redirects]]
+  from = "/tours/"
+  to   = "/tours.html"
+  status = 200
+
+[[redirects]]
+  from = "/index.html"
+  to   = "/"
+  status = 301
+
+[[redirects]]
+  from = "/favicon.ico"
+  to   = "/favicon.svg"
+  status = 200
+
+# ── Guide clean URLs (200 rewrite — no redirect loop) ───────────────────────
+[[redirects]]
+  from = "/guides/:slug"
+  to   = "/guides/:slug.html"
+  status = 200
+
+[[redirects]]
+  from = "/guides/:slug/"
+  to   = "/guides/:slug.html"
+  status = 200
+
+# ── Security: block common vulnerability scanner paths (410 = permanently gone) ──
+[[redirects]]
+  from = "/.env"
+  to   = "/404.html"
+  status = 410
+
+[[redirects]]
+  from = "/.env.*"
+  to   = "/404.html"
+  status = 410
+
+[[redirects]]
+  from = "/.git/*"
+  to   = "/404.html"
+  status = 410
+
+[[redirects]]
+  from = "/config.json"
+  to   = "/404.html"
+  status = 410
+
+[[redirects]]
+  from = "/wp-admin/*"
+  to   = "/404.html"
+  status = 410
+
+[[redirects]]
+  from = "/wp-login.php"
+  to   = "/404.html"
+  status = 410
+
+[[redirects]]
+  from = "/xmlrpc.php"
+  to   = "/404.html"
+  status = 410
+
+[[redirects]]
+  from = "/wp-includes/*"
+  to   = "/404.html"
+  status = 410
+
+[[redirects]]
+  from = "/wp-content/*"
+  to   = "/404.html"
+  status = 410
+
+[[redirects]]
+  from = "/.htaccess"
+  to   = "/404.html"
+  status = 410
+
+[[redirects]]
+  from = "/phpinfo.php"
+  to   = "/404.html"
+  status = 410
