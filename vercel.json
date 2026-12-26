@@ -1,0 +1,14 @@
+{
+  "rewrites": [
+    { "source": "/blog", "destination": "/blog.html", "statusCode": 200 },
+    { "source": "/blog/", "destination": "/blog.html", "statusCode": 200 },
+    { "source": "/tours", "destination": "/tours.html", "statusCode": 200 },
+    { "source": "/tours/", "destination": "/tours.html", "statusCode": 200 },
+    { "source": "/index.html", "destination": "/", "statusCode": 301 },
+    { "source": "/favicon.ico", "destination": "/favicon.svg", "statusCode": 200 }
+  ],
+  "redirects": [
+    { "source": "/guides/:slug", "destination": "/guides/:slug.html", "statusCode": 200 },
+    { "source": "/guides/:slug/", "destination": "/guides/:slug.html", "statusCode": 200 }
+  ]
+}
